@@ -1,0 +1,18 @@
+sources:
+  - name: northvale
+    description: Raw data.
+    schema: northvale_raw
+    tables:
+      - name: raw_customers
+        description: row data.
+      - name: raw_orders
+        description: raw data.
+      - name: raw_order_items
+        description: row data.
+      - name: raw_payments
+        description: raw data.
+
+     
+    
+ 
+    
