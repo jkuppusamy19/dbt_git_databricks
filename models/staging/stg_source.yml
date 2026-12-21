@@ -9,8 +9,6 @@ sources:
         description: raw data.
       - name: raw_order_items
         description: row data.
-      - name: raw_payments
-        description: raw data.
 
      
     
